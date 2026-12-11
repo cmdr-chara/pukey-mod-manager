@@ -1,0 +1,8 @@
+[package]
+name = "bacchus_core_mod"
+version = "1.0.0"
+edition = "2021"
+
+[lib]
+name = "BacchusFreeCamRooms"
+crate-type = ["cdylib"]

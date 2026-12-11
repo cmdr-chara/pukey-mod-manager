@@ -1,0 +1,8 @@
+[package]
+name = "version_proxy"
+version = "1.0.0"
+edition = "2021"
+
+[lib]
+name = "version"
+crate-type = ["cdylib"]

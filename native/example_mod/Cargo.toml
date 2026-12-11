@@ -1,0 +1,8 @@
+[package]
+name = "example_mod"
+version = "1.0.0"
+edition = "2021"
+
+[lib]
+name = "ExampleMod"
+crate-type = ["cdylib"]

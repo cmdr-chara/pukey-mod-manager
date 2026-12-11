@@ -1,0 +1,16 @@
+native/target/
+logs/
+__pycache__/
+config.json
+bookmarks.json
+# Nessun materiale ufficiale nel repository: la grafica viene generata
+# dal DLC Digital Artbook dell'utente in %LOCALAPPDATA%/PukeyModManager/art_cache
+app/assets/*
+!app/assets/fonts/
+
+# Build outputs: run build_native.bat to produce them
+bin/*.dll
+examples/*.zip
+
+# The author's own in-game screenshots used on the Nexus page
+nexus/images/ingame_*

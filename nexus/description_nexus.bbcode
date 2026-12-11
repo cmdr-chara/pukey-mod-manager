@@ -1,0 +1,101 @@
+[img]HEADER[/img]
+
+A small desktop window that sits next to the game and gives you a free camera, one-click room changes and a place to keep your mods.
+Nothing is drawn over the game and nothing is written to your save. Free, with no donations and no paywall.
+
+[img]SECTION_01_FREE_CAM[/img]
+
+[list]
+[*][b]F5[/b] detaches the camera: move with WASD, rise and sink with E / Q, look with the right mouse button or the arrow keys
+[*]Shift for speed, Alt for slow, careful framing
+[*]Field of view with + / -, roll with Z / X, C to level the horizon
+[*]Your character can stay frozen in place while the camera moves
+[*][b]T[/b] moves the character to where the camera is
+[*]Speed, boost, sensitivity, field of view and roll on sliders that apply while you play
+[/list]
+
+[img]SECTION_02_ROOMS[/img]
+
+[list]
+[*]Main bar, Restroom, Fam's room, Entrance and Behind the counter, each one click away, or [b]F7[/b] in game to go through them
+[*]Destinations are the game's own warp and interact points, read from the map while it runs
+[*]The restroom is only built when its door is used, so the mod uses the door for you
+[*]Move the player and the camera together, or only one of them
+[*][b]F8[/b] player NoClip: no collision, free flight, E / Q to change height
+[*]Lighting and fog presets (match, search won, search lost, Event 000) and an [b]Original[/b] button to undo them
+[*]A searchable list of every interact point on the map, with coordinates and a Go button
+[*]Bookmarks for your own spots, or type coordinates and go
+[/list]
+
+[img]SECTION_03_MOD_MANAGER[/img]
+
+[list]
+[*]Drop .dll, .pak / .utoc / .ucas or .zip files on the window to install them
+[*]Switch mods on and off without deleting them
+[*]A small version.dll loader starts DLL mods with the game and forwards everything else to Windows; one click removes it
+[*]Launch through Steam (Steam Input and achievements stay on) or directly
+[*]The logs of the loader and of every mod from the last launch, in one page
+[*]English and Italian interface
+[/list]
+
+[img]SECTION_04_FOR_MODDERS[/img]
+
+Put a [b]YourMod.manager.json[/b] next to your DLL and your mod gets its own page in the sidebar: switches, sliders, buttons, live values and key hints, in the same style as the rest of the window.
+The page talks to your mod over a named pipe with three JSON commands: [b]get_state[/b], [b]set[/b] and [b]press[/b]. The Mod Manager only reads the file; your code never runs inside it.
+[b]ExampleMod[/b] comes with its full source to start from: it plays a sound on F10, counts the presses and has its own page.
+
+[img]SECTION_05_SCREENSHOTS[/img]
+
+[img]SCREENSHOT_ROOMS[/img]
+[img]INGAME_FAM_WIDE[/img]
+[img]SCREENSHOT_FREE_CAM[/img]
+[img]INGAME_BAR_FROM_ABOVE[/img]
+[img]SCREENSHOT_MOD_PAGE[/img]
+[img]INGAME_HALLWAY[/img]
+
+[img]SECTION_06_INSTALL[/img]
+
+[list=1]
+[*]In Steam, right click the game > Manage > Browse local files
+[*]Extract the archive there, so that the [b]ModManager[/b] folder sits next to the [b]PUKEY_GODDESS_SHOT_TRICK[/b] folder
+[*]Run [b]ModManager\PukeyModManager.exe[/b]
+[*]In [b]Mods[/b], press [b]Install loader[/b]
+[*]Press [b]PLAY[/b]; the button reads [b]IN GAME[/b] once the mod is connected
+[/list]
+[b]Removing it:[/b] press Uninstall next to the loader, then delete the ModManager folder.
+[b]Updating:[/b] extract the new version over the old one. Mods, bookmarks and settings are kept.
+
+[img]SECTION_07_CONTROLS[/img]
+
+[list]
+[*][b]F5[/b] Free Cam · [b]F6[/b] continuous mouse-look · [b]F7[/b] next room · [b]F8[/b] player NoClip
+[*][b]W A S D[/b] move · [b]E[/b] / [b]Space[/b] up · [b]Q[/b] / [b]Ctrl[/b] down · [b]right mouse[/b] or [b]arrows[/b] look
+[*][b]Shift[/b] fast · [b]Alt[/b] slow · [b]Z / X / C[/b] roll left, right, reset · [b]+ / -[/b] field of view
+[*][b]R[/b] back to the game camera · [b]T[/b] bring the character to the camera
+[/list]
+
+[img]SECTION_08_NOTES[/img]
+
+[list]
+[*]Single player.
+[*]Built for game version [b]1.0.1[/b] (Steam build 27263398). After a game update the camera and rooms may stop working until the mod is updated; turn the loader off to play without it meanwhile.
+[*]NoClip and the restroom door need search mode, where you control the character. At the counter, use the Free Cam.
+[*]Run one free camera at a time: other camera mods will fight over the view. UE4SS mods use a different loader file and can stay installed.
+[*]Some antivirus programs flag version.dll loaders as suspicious. It is a known false positive for this technique, and the loader's source is included.
+[*]If you own the [b]Digital Artbook[/b] DLC, the window reads its illustrations from your installation and Fam gets a few animations. None of that artwork is in the download; without the DLC you get the gothic-window scene from the screenshots.
+[*]Settings live in ModManager\config.json, logs in ModManager\logs. When reporting a bug, say what you clicked and attach the logs.
+[/list]
+
+[img]SECTION_09_CHANGELOG[/img]
+
+[b]1.0.0[/b] - first release: Free Cam, rooms, player NoClip, lighting presets, mod manager and loader, pages for mods, English and Italian.
+
+[img]SECTION_10_FINE_PRINT[/img]
+
+Unofficial fan-made tool, not made, endorsed or supported by [b]Alliance Arts[/b].
+本作品は『PUKEY GODDESS SHOT TRICK』の二次創作です。
+No game files or official artwork are included. Free, and it will stay free. If Alliance Arts asks for it to be removed, it will be removed.
+Fonts: Amarante and Oswald, SIL Open Font License.
+
+[img]DIVIDER_WINDOWS[/img]
+Made by [b]cmdrchara[/b].

@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "id": "example_mod",
+  "pipe": "PukeyMod_ExampleMod",
+  "icon": "ExampleMod.png",
+  "name": { "it": "Esempio", "en": "Example" },
+  "page": {
+    "eyebrow": { "it": "Mod aggiunta", "en": "Added mod" },
+    "title": { "it": "Mod di esempio", "en": "Example mod" },
+    "description": {
+      "it": "Una mod minima che mostra cosa può aggiungere al Mod Manager: suona quando premi F10 in gioco.",
+      "en": "A minimal mod showing what a mod can add to the Mod Manager: it plays a sound when you press F10 in game."
+    },
+    "sections": [
+      {
+        "title": { "it": "Suono", "en": "Sound" },
+        "controls": [
+          {
+            "type": "toggle",
+            "id": "beep_enabled",
+            "label": { "it": "Suona con F10", "en": "Beep on F10" },
+            "caption": { "it": "Il segnale di Windows, solo con il gioco in primo piano", "en": "The Windows chime, only while the game is focused" }
+          },
+          {
+            "type": "slider",
+            "id": "beep_repeat",
+            "label": { "it": "Ripetizioni", "en": "Repeats" },
+            "min": 1,
+            "max": 5,
+            "decimals": 0,
+            "suffix": "×"
+          },
+          {
+            "type": "button",
+            "id": "test_beep",
+            "label": { "it": "Prova il suono", "en": "Test the sound" }
+          }
+        ]
+      },
+      {
+        "title": { "it": "Contatore", "en": "Counter" },
+        "controls": [
+          { "type": "value", "id": "presses", "label": { "it": "F10 PREMUTO", "en": "F10 PRESSED" } },
+          { "type": "button", "id": "reset_counter", "label": { "it": "Azzera", "en": "Reset" } },
+          { "type": "keys", "keys": ["F10"], "label": { "it": "Suona e conta, in gioco", "en": "Beep and count, in game" } }
+        ]
+      }
+    ]
+  }
+}
